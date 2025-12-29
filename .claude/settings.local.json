@@ -30,7 +30,9 @@
       "Bash(pwsh -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json -RequireTasks -IncludeTasks)",
       "Bash(ls -la \"E:\\\\Governer Sindh IT Course\\\\Quarter No 4 \\(Agentic AI\\) Level 2\\\\Hackathon--1-Complete-New\\\\specs\\\\001-digital-twin-sim\\\\checklists\"\")",
       "Bash(dir \"E:\\\\Governer Sindh IT Course\\\\Quarter No 4 \\(Agentic AI\\) Level 2\\\\Hackathon--1-Complete-New\\\\specs\\\\001-digital-twin-sim\\\\checklists\")",
-      "Bash(dir specs /ad /b)"
+      "Bash(dir specs /ad /b)",
+      "Bash(ls -la \"E:/Governer Sindh IT Course/Quarter No 4 \\(Agentic AI\\) Level 2/Hackathon--1-Complete-New/specs/003-vision-language-action-vla/checklists/\")",
+      "Bash(mkdir -p \"E:\\\\Governer Sindh IT Course\\\\Quarter No 4 \\(Agentic AI\\) Level 2\\\\Hackathon--1-Complete-New\\\\frontend_book\\\\examples\\\\vla-basics\")"
     ]
   }
 }

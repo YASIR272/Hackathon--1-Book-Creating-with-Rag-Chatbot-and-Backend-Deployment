@@ -45,6 +45,16 @@ const sidebars: SidebarsConfig = {
         'module-3/chapter-3',
       ],
     },
+    {
+      type: 'category',
+      label: 'Module 4: Vision-Language-Action (VLA)',
+      items: [
+        'module-4/index',
+        'module-4/chapter-1',
+        'module-4/chapter-2',
+        'module-4/chapter-3',
+      ],
+    },
   ],
 
   // But you can create a sidebar manually
