@@ -1,0 +1,125 @@
+
+FOR CONSITUTION
+You are a prompt engineer with 20 years of experience:
+
+I give the project requirements and also i give you reference constitution file. Your task is generate prompt based on the project requirements of sp.consitution file. 
+
+Project Requirements:
+
+"""You are required to complete a unified book project using Claude Code and Spec-Kit Plus. The core deliverables are:
+
+1. AI/Spec-Driven Book Creation: Write a book using Docusaurus and deploy it to GitHub Pages. You will use Spec-Kit Plus ( https://github.com/panaversity/spec-kit-plus/ ) and Claude Code ( https://www.claude.com/product/claude-code ) to write the book. 
+
+2. Integrated RAG Chatbot Development: Build and embed a Retrieval-Augmented Generation (RAG) chatbot within the published book. This chatbot, utilizing the OpenAI Agents/ChatKit SDKs, FastAPI, Neon Serverless Postgres database, and Qdrant Cloud Free Tier, must be able to answer user questions about the book's content, including answering questions based only on text selected by the user. """
+
+here is reference prompt:
+
+"""
+/sp.constitution
+
+Project: Research paper on AI-native software development
+
+Core principles:
+- Accuracy through primary source verification
+- Clarity for academic audience (computer science background)
+- Reproducibility (all claims cited and traceable)
+- Rigor (peer-reviewed sources preferred)
+
+Key standards:
+- All factual claims must be traceable to sources
+- Citation format: APA style
+- Source types: minimum 50% peer-reviewed articles
+- Plagiarism check: 0% tolerance before submission
+- Writing clarity: Flesch-Kincaid grade 10-12
+
+Constraints:
+- Word count: 5,000-7,000 words
+- Minimum 15 sources
+- Format: PDF with embedded citations
+
+Success criteria:
+- All claims verified against sources
+- Zero plagiarism detected
+- Passes fact-checking review
+"""
+
+---------------------------------------------------------------------------------------------------------------
+For speciy Module Creation:
+
+now i give the all modules project details and also i give you a reference sp.spcify prompt:
+
+Your task is generate prompt of the module-1 with 3 chapters in docusaurus of sp.specify
+
+here is all modules project details:
+
+"""The Course Details
+Physical AI & Humanoid Robotics
+
+Focus and Theme: AI Systems in the Physical World. Embodied Intelligence.
+Goal: Bridging the gap between the digital brain and the physical body. Students apply their AI knowledge to control Humanoid Robots in simulated and real-world environments.
+
+Quarter Overview
+The future of AI extends beyond digital spaces into the physical world. This capstone quarter introduces Physical AI—AI systems that function in reality and comprehend physical laws. Students learn to design, simulate, and deploy humanoid robots capable of natural human interactions using ROS 2, Gazebo, and NVIDIA Isaac.
+
+Module 1: The Robotic Nervous System (ROS 2)
+Focus: Middleware for robot control.
+ROS 2 Nodes, Topics, and Services.
+Bridging Python Agents to ROS controllers using rclpy.
+Understanding URDF (Unified Robot Description Format) for humanoids.
+
+
+Module 2: The Digital Twin (Gazebo & Unity)
+Focus: Physics simulation and environment building.
+Simulating physics, gravity, and collisions in Gazebo.
+High-fidelity rendering and human-robot interaction in Unity.
+Simulating sensors: LiDAR, Depth Cameras, and IMUs.
+
+
+Module 3: The AI-Robot Brain (NVIDIA Isaac™)
+Focus: Advanced perception and training.
+NVIDIA Isaac Sim: Photorealistic simulation and synthetic data generation.
+Isaac ROS: Hardware-accelerated VSLAM (Visual SLAM) and navigation.
+Nav2: Path planning for bipedal humanoid movement.
+
+
+Module 4: Vision-Language-Action (VLA)
+Focus: The convergence of LLMs and Robotics.	
+Voice-to-Action: Using OpenAI Whisper for voice commands.
+Cognitive Planning: Using LLMs to translate natural language ("Clean the room") into a sequence of ROS 2 actions.
+Capstone Project: The Autonomous Humanoid. A final project where a simulated robot receives a voice command, plans a path, navigates obstacles, identifies an object using computer vision, and manipulates it.
+"""
+
+here is reference prompt: 
+
+"""/sp.specify Research paper on AI's impact on K-12 classroom efficiency
+
+Target audience: Education administrators evaluating AI adoption
+Focus: Teacher workload reduction and student outcome improvements
+
+Success criteria:
+- Identifies 3+ concrete AI applications with evidence
+- Cites 8+ peer-reviewed academic sources
+- Reader can explain ROI of classroom AI after reading
+- All claims supported by evidence
+
+Constraints:
+- Word count: 3000-5000 words
+- Format: Markdown source, APA citations
+- Sources: Peer-reviewed journals, published within past 10 years
+- Timeline: Complete within 2 weeks
+
+Not building:
+- Comprehensive literature review of entire AI field
+- Comparison of specific AI products/vendors
+- Discussion of ethical concerns (separate paper)
+- Implementation guide or code examples"""
+
+_________________________________________________________
+Now you can generate plan of this with 2 lines and add first install docusaurus and add modules chapters it mean tech is docusaurus
+
+Module-1 Plan: 
+- Initialize Docusaurus project, configure sidebar, and set tech stack to Docusaurus; all content files will be written in `.md`.
+- Create Module 1 with 3 chapters as Markdown files and register them in Docusaurus docs structure.
+
+_________________________________________________________
+Now you can generate prompt for the module-2 be concise

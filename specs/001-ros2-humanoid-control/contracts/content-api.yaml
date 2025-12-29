@@ -1,0 +1,104 @@
+# API Contract: Documentation Content Management
+
+## Overview
+API contract for managing documentation content related to ROS 2 fundamentals module. This contract defines the interfaces for content retrieval and management within the documentation system.
+
+## Endpoints
+
+### GET /api/content/{module}/{chapter}
+Retrieve content for a specific chapter in a module.
+
+**Request**:
+- Path Parameters:
+  - module (string, required): Module identifier (e.g., "module-1")
+  - chapter (string, required): Chapter identifier (e.g., "chapter-1", "chapter-2", "chapter-3")
+
+**Response**:
+- Status: 200 OK
+- Content-Type: application/json
+- Body:
+  ```json
+  {
+    "id": "chapter-1",
+    "title": "ROS 2 Fundamentals",
+    "content": "# ROS 2 Fundamentals\n\nThis chapter covers...",
+    "prerequisites": ["basic-programming", "python-fundamentals"],
+    "learningObjectives": [
+      "Understand ROS 2 architecture",
+      "Identify nodes, topics, services, and actions",
+      "Explain DDS communication patterns"
+    ],
+    "examples": [
+      {
+        "id": "node-publisher-example",
+        "title": "Simple Publisher Node",
+        "language": "python",
+        "code": "import rclpy\nfrom std_msgs.msg import String\n...",
+        "description": "Example of a simple publisher node"
+      }
+    ],
+    "relatedTopics": ["ros1-comparison", "dds-intro", "middleware-patterns"]
+  }
+  ```
+
+### GET /api/search
+Search documentation content.
+
+**Request**:
+- Query Parameters:
+  - q (string, required): Search query
+  - limit (integer, optional): Maximum number of results (default: 10)
+
+**Response**:
+- Status: 200 OK
+- Content-Type: application/json
+- Body:
+  ```json
+  {
+    "results": [
+      {
+        "id": "chapter-1-section-3",
+        "title": "DDS Communication Patterns",
+        "excerpt": "DDS (Data Distribution Service) provides the underlying...",
+        "url": "/docs/module-1/chapter-1#dds-communication",
+        "relevance": 0.95
+      }
+    ],
+    "total": 1
+  }
+  ```
+
+### GET /api/modules/{moduleId}/toc
+Retrieve table of contents for a module.
+
+**Request**:
+- Path Parameters:
+  - moduleId (string, required): Module identifier
+
+**Response**:
+- Status: 200 OK
+- Content-Type: application/json
+- Body:
+  ```json
+  {
+    "id": "module-1",
+    "title": "The Robotic Nervous System (ROS 2)",
+    "chapters": [
+      {
+        "id": "chapter-1",
+        "title": "ROS 2 Fundamentals",
+        "sections": ["introduction", "architecture", "dds", "communication-patterns"]
+      },
+      {
+        "id": "chapter-2",
+        "title": "Python Control with rclpy",
+        "sections": ["node-creation", "publishing", "subscribing", "ai-bridge"]
+      },
+      {
+        "id": "chapter-3",
+        "title": "Humanoid URDF Basics",
+        "sections": ["urdf-intro", "links-joints", "frames", "visual-vs-collision"]
+      }
+    ]
+  }
+  ```

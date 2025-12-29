@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir historypromptsconstitution)",
+      "Bash(mkdir -p history/prompts/constitution)",
+      "Bash(git fetch --all --prune)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json -Number 1 -ShortName \"ros2-humanoid-control\" -FeatureDescription \"Module 1: The Robotic Nervous System \\(ROS 2\\)\n\nTarget audience:\nAI engineers and software developers entering Physical AI.\n\nFocus:\nROS 2 as middleware connecting AI agents to humanoid robot control.\n\nChapters:\n\nChapter 1: ROS 2 Fundamentals\n- ROS 2 architecture and DDS\n- Nodes, topics, services, actions\n- ROS 2 as a robotic nervous system\n\nChapter 2: Python Control with rclpy\n- Writing ROS 2 nodes in Python\n- Publishing/subscribing to control topics\n- Bridging AI agents to ROS controllers\n\nChapter 3: Humanoid URDF Basics\n- Purpose of URDF\n- Links, joints, frames\n- Visual vs collision models\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/setup-plan.ps1\" -Json)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/update-agent-context.ps1\" -AgentType claude)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json)",
+      "Bash(dir specs001-ros2-humanoid-controlcontracts)",
+      "Bash(dir \"specs/001-ros2-humanoid-control/contracts/\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json -RequireTasks -IncludeTasks)",
+      "Bash(if exist \"specs\\\\001-ros2-humanoid-control\\\\checklists\" dir \"specs\\\\001-ros2-humanoid-control\\\\checklists\")",
+      "Bash(dir \"specs/001-ros2-humanoid-control/checklists/\")",
+      "Bash(git rev-parse --git-dir)",
+      "Bash(npx create-docusaurus@latest frontend_book classic)",
+      "Bash(dir frontend_book)",
+      "Bash(powershell -Command \"Get-ChildItem frontend_book\")",
+      "Bash(npx create-docusaurus@latest frontend_book)",
+      "Bash(if [ -d \"frontend_book\" ])",
+      "Bash(then echo \"frontend_book directory exists\")",
+      "Bash(else echo \"frontend_book directory does not exist\")",
+      "Bash(fi)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json -Number 1 -ShortName \"digital-twin-sim\" -FeatureDescription \"/sp.specify Module 2: The Digital Twin \\(Gazebo & Unity\\)\n\nTarget audience:\nAI and robotics developers building simulated humanoid systems.\n\nFocus:\nPhysics-based simulation and digital twin environments for humanoid robots.\n\nChapters:\n\nChapter 1: Physics Simulation with Gazebo\n- World building, gravity, and collisions\n- Simulating humanoid motion\n- Sensor simulation basics\n\nChapter 2: High-Fidelity Interaction with Unity\n- Visual realism and human–robot interaction\n- Environment design for digital twins\n- Synchronization concepts with robot states\n\nChapter 3: Simulated Sensors for Perception\n- LiDAR, depth cameras, and IMUs\n- Sensor data pipelines\n- Preparing data for AI perception models\")"
+    ]
+  }
+}
