@@ -25,6 +25,26 @@ const sidebars: SidebarsConfig = {
         'module-1/chapter-3',
       ],
     },
+    {
+      type: 'category',
+      label: 'Module 2: The Digital Twin (Gazebo & Unity)',
+      items: [
+        'module-2/index',
+        'module-2/chapter-1',
+        'module-2/chapter-2',
+        'module-2/chapter-3',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Module 3: The AI-Robot Brain (NVIDIA Isaac™)',
+      items: [
+        'module-3/index',
+        'module-3/chapter-1',
+        'module-3/chapter-2',
+        'module-3/chapter-3',
+      ],
+    },
   ],
 
   // But you can create a sidebar manually

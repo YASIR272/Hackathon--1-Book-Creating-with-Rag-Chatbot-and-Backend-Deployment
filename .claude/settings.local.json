@@ -22,7 +22,15 @@
       "Bash(then echo \"frontend_book directory exists\")",
       "Bash(else echo \"frontend_book directory does not exist\")",
       "Bash(fi)",
-      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json -Number 1 -ShortName \"digital-twin-sim\" -FeatureDescription \"/sp.specify Module 2: The Digital Twin \\(Gazebo & Unity\\)\n\nTarget audience:\nAI and robotics developers building simulated humanoid systems.\n\nFocus:\nPhysics-based simulation and digital twin environments for humanoid robots.\n\nChapters:\n\nChapter 1: Physics Simulation with Gazebo\n- World building, gravity, and collisions\n- Simulating humanoid motion\n- Sensor simulation basics\n\nChapter 2: High-Fidelity Interaction with Unity\n- Visual realism and human–robot interaction\n- Environment design for digital twins\n- Synchronization concepts with robot states\n\nChapter 3: Simulated Sensors for Perception\n- LiDAR, depth cameras, and IMUs\n- Sensor data pipelines\n- Preparing data for AI perception models\")"
+      "Bash(powershell -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json -Number 1 -ShortName \"digital-twin-sim\" -FeatureDescription \"/sp.specify Module 2: The Digital Twin \\(Gazebo & Unity\\)\n\nTarget audience:\nAI and robotics developers building simulated humanoid systems.\n\nFocus:\nPhysics-based simulation and digital twin environments for humanoid robots.\n\nChapters:\n\nChapter 1: Physics Simulation with Gazebo\n- World building, gravity, and collisions\n- Simulating humanoid motion\n- Sensor simulation basics\n\nChapter 2: High-Fidelity Interaction with Unity\n- Visual realism and human–robot interaction\n- Environment design for digital twins\n- Synchronization concepts with robot states\n\nChapter 3: Simulated Sensors for Perception\n- LiDAR, depth cameras, and IMUs\n- Sensor data pipelines\n- Preparing data for AI perception models\")",
+      "Skill(sp.tasks)",
+      "Bash(npx tsx .specify/scripts/typescript/sp.tasks.ts)",
+      "Bash(pwsh -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json)",
+      "Bash(ls -la \"E:\\\\Governer Sindh IT Course\\\\Quarter No 4 \\(Agentic AI\\) Level 2\\\\Hackathon--1-Complete-New\\\\specs\\\\001-digital-twin-sim\")",
+      "Bash(pwsh -File \".specify/scripts/powershell/check-prerequisites.ps1\" -Json -RequireTasks -IncludeTasks)",
+      "Bash(ls -la \"E:\\\\Governer Sindh IT Course\\\\Quarter No 4 \\(Agentic AI\\) Level 2\\\\Hackathon--1-Complete-New\\\\specs\\\\001-digital-twin-sim\\\\checklists\"\")",
+      "Bash(dir \"E:\\\\Governer Sindh IT Course\\\\Quarter No 4 \\(Agentic AI\\) Level 2\\\\Hackathon--1-Complete-New\\\\specs\\\\001-digital-twin-sim\\\\checklists\")",
+      "Bash(dir specs /ad /b)"
     ]
   }
 }
