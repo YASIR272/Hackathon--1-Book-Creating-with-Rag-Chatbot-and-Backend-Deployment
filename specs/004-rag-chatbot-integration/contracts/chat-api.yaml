@@ -1,0 +1,81 @@
+# RAG Chatbot API Contract
+
+## Overview
+RESTful API for the RAG chatbot system that allows users to ask questions about book content. The API supports both general book queries and queries about user-selected text.
+
+## Base URL
+`/api/v1`
+
+## Authentication
+API key in header: `X-API-Key` (for production) or no authentication (for development)
+
+## Endpoints
+
+### POST /chat/query
+Submit a query to the RAG system
+
+#### Request
+```json
+{
+  "query_text": "string, required - The question from the user",
+  "selected_text": "string, optional - Text selected by user on the page",
+  "context_mode": "enum, required - 'general' or 'selected_text'",
+  "session_id": "string, optional - Conversation session identifier"
+}
+```
+
+#### Response (Success 200)
+```json
+{
+  "response_id": "string - Unique identifier for this response",
+  "response_text": "string - The AI-generated answer",
+  "sources": [
+    {
+      "document_path": "string - Path to source document",
+      "section_title": "string - Title of the section",
+      "similarity_score": "float - Relevance score (0.0-1.0)"
+    }
+  ],
+  "confidence_score": "float - Confidence in the response (0.0-1.0)",
+  "timestamp": "string - ISO 8601 timestamp"
+}
+```
+
+#### Response (Error 400)
+```json
+{
+  "error": "string - Error message",
+  "code": "string - Error code"
+}
+```
+
+#### Response (Error 500)
+```json
+{
+  "error": "string - Internal server error message",
+  "code": "INTERNAL_ERROR"
+}
+```
+
+### GET /health
+Check the health status of the API
+
+#### Response (Success 200)
+```json
+{
+  "status": "string - Health status (e.g., 'healthy')",
+  "timestamp": "string - ISO 8601 timestamp",
+  "dependencies": {
+    "qdrant": "string - Status of Qdrant connection",
+    "openrouter": "string - Status of OpenRouter connection"
+  }
+}
+```
+
+## Error Codes
+- `INVALID_QUERY`: Query text is empty or invalid
+- `NO_RELEVANT_CONTENT`: No relevant content found in the book for the query
+- `EMBEDDING_ERROR`: Error occurred during embedding generation
+- `RETRIEVAL_ERROR`: Error occurred during content retrieval
+- `GENERATION_ERROR`: Error occurred during response generation
+- `INTERNAL_ERROR`: General internal server error
